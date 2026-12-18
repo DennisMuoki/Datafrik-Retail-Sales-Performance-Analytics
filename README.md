@@ -223,17 +223,6 @@ The source documentation identifies these follow-up opportunities:
 
 ## [![Repository contents](https://img.shields.io/badge/11-Repository%20contents-0b7285)](#repository-contents)
 
-```
-.
-├── Images/
-│   ├── 01-power-query-data-preparation.png
-│   ├── 02-excel-foundations.png
-│   └── 03-retail-sales-dashboard.png
-├── Datafrik_Retail_Sales_Performance_Project.xlsx
-├── ATTRIBUTION.md
-└── README.md
-```
-
 The Excel companion contains documentation sheets for the published dashboard metrics, country revenue, documented product names, payment-method scope, dataset dimensions, and source attribution. It intentionally does not create unpublished transaction rows or unpublished breakdowns.
 
 ## [![Conclusion](https://img.shields.io/badge/12-Conclusion-0b7285)](#conclusion)
