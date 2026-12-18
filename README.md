@@ -8,10 +8,6 @@
 
 A Datafrik learning project that turns retail sales data into an interactive Excel dashboard covering 2024–2025. The workflow combines Excel fundamentals, Power Query, Power Pivot, Pivot Tables, KPIs, charts, and dashboard design.
 
-The repository is based on the project documentation published in [“From Excel Fundamentals to an Interactive Dashboard: My Retail Sales Analytics Journey”](https://medium.com/@infolinkmuoki/from-excel-fundamentals-to-an-interactive-dashboard-my-retail-sales-analytics-journey-aa0ae9b0813d), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
-
-> **Accuracy note:** The source article publishes screenshots and selected dashboard figures, but it does not publish the original `.xlsx` workbook or the complete row-level dataset. The included Excel file is therefore a documentation companion built only from information explicitly published in the article. It does not claim to be the original source workbook.
-
 ## Table of contents
 
 - [Project overview](#project-overview)
@@ -249,5 +245,3 @@ This project demonstrates how Excel fundamentals, data preparation, data modelin
 - [Original Medium article](https://medium.com/@infolinkmuoki/from-excel-fundamentals-to-an-interactive-dashboard-my-retail-sales-analytics-journey-aa0ae9b0813d)
 
 - [Dennis Muoki on Medium](https://medium.com/@infolinkmuoki)
-
-The screenshots in `Images/` were downloaded from the image URLs embedded in the original article. See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the asset mapping.
