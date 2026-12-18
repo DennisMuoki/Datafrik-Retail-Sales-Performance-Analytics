@@ -4,7 +4,7 @@ An Excel-based retail sales analytics project that transforms 2024–2025 transa
 
 ## Project overview
 
-This project brings together Excel data preparation, analysis, visualization, KPI design, and business interpretation. The dashboard gives users a single place to review overall performance and filter results by year, product category, and sales channel.
+This project brings together Excel fundamentals, data preparation, analysis, visualization, KPI design, and business interpretation. The dashboard gives users a single place to review overall performance and filter results by year, product category, and sales channel.
 
 The work was completed as part of a data analytics learning journey at Datafrik.
 
@@ -150,18 +150,18 @@ No workbook or screenshot files were included with the supplied project material
 
 | KPI | Reported result | Purpose |
 | --- | --- | --- |
-| Total revenue | 49,657,250 | Measures revenue generated during the selected period |
-| Year-over-year growth | 109.8% | Compares performance across years |
+| Total revenue | 49,134,250 | Measures revenue generated during the selected period |
+| Year-over-year growth | 110.5% | Compares performance across years |
 | Total transactions | 250 | Measures recorded transaction volume |
-| Total quantity | 4,860 | Measures units sold |
+| Total quantity | 4,805 | Measures units sold |
 
 ## Key insights
 
-- **India was the leading country by revenue**, contributing 14,086,125.
+- **India was the leading country by revenue**, contributing 13,856,125.
 
-- **South Africa was the second-highest contributor**, with revenue of 10,160,175.
+- **South Africa was the second-highest contributor**, with revenue of 10,112,175.
 
-- The United Kingdom, United States, and Nigeria contributed 8,889,000, 8,580,625, and 7,941,325, respectively.
+- The United Kingdom, United States, and Nigeria contributed 8,634,000, 8,580,625, and 7,941,325, respectively.
 
 - **Dangote Sugar 50kg was the top displayed product**, generating 11,528,250 in revenue.
 
@@ -170,6 +170,8 @@ No workbook or screenshot files were included with the supplied project material
 - Transaction counts across Cash, Credit, POS, and Transfer were relatively balanced, ranging from 57 to 68.
 
 - The monthly revenue view enables the business to identify stronger and weaker periods instead of relying only on total revenue.
+
+The five country figures published in the report sum to 49,124,250. This is 10,000 below the published total revenue of 49,134,250, so the country breakdown should be reconciled against the source workbook before being used for financial reporting.
 
 ## Business recommendations
 
@@ -209,9 +211,15 @@ No workbook or screenshot files were included with the supplied project material
 
 - GitHub project documentation
 
+## Lessons learned
+
+The project demonstrates how individual Excel skills connect in a complete analytics workflow. Excel formulas support calculations, Power Query supports structured and repeatable preparation, Power Pivot and PivotTables support analysis, and charts and KPI cards communicate the results.
+
+The work also reinforced the value of combining technical practice with professional development. Building a practical project, documenting it on GitHub, and communicating the results are part of developing as a data analyst.
+
 ## Project link
 
-- [Project article: From Excel Fundamentals to an Interactive Dashboard: My Retail Sales Analytics Journey](https://medium.com/@infolinkmuoki/from-excel-fundamentals-to-an-interactive-dashboard-my-retail-sales-analytics-journey-aa0ae9b0813d?sharedUserId=infolinkmuoki)
+- [Project article: From Excel Fundamentals to an Interactive Dashboard: Datafrik Retail Sales Analytics Project](https://medium.com/@infolinkmuoki/from-excel-fundamentals-to-an-interactive-dashboard-my-retail-sales-analytics-journey-aa0ae9b0813d?sharedUserId=infolinkmuoki)
 
 ## Author
 
