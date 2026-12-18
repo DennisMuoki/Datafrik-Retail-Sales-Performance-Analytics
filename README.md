@@ -1,4 +1,4 @@
-# Retail Sales Performance Analysis Dashboard
+# Datafrik Retail Sales Performance Analysis Dashboard
 
 An Excel-based retail sales analytics project that transforms 2024–2025 transaction data into an interactive dashboard for monitoring revenue, transactions, product performance, markets, payment methods, and monthly sales trends.
 
